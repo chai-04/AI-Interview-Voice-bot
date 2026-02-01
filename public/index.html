@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Interview Representative</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+
+  <div class="app-card">
+
+    <!-- HEADER -->
+    <div class="header">
+      <div>
+        <h1>AI Interview Representative: <span>Chaithanya Bandari</span></h1>
+      </div>
+      <a
+  class="resume-btn"
+  href="/FinalResume.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  View My Resume
+</a>
+
+    </div>
+
+    <!-- MIC SECTION -->
+    <div class="mic-section">
+      <div id="micBtn" class="mic-ring">
+        <div class="mic-core">🎙️</div>
+      </div>
+      <p class="mic-text">Click to Speak</p>
+    </div>
+
+    <!-- CHAT PREVIEW -->
+    <div class="chat-preview">
+      <div class="bubble question">What are your top 3 growth areas?</div>
+      <div class="bubble answer">My top 3 growth areas are...</div>
+    </div>
+
+    <!-- QUICK STARTS -->
+    <div class="quick-starts">
+      <p class="qs-title">Quick Starts</p>
+      <div class="qs-buttons">
+        <button>What is your superpower?</button>
+        <button>Tell me your life story</button>
+        <button>Where do you see yourself in 5 years?</button>
+      </div>
+    </div>
+
+    <!-- STOP BUTTON -->
+    <button id="stopBtn" class="stop-btn">🛑 Stop Answer</button>
+
+    <!-- RESPONSE -->
+    <div class="response-area">
+  <div class="label">You asked</div>
+  <div id="userText" class="response-box"></div>
+
+  <div class="label">Bot response</div>
+  <div id="botText" class="response-box"></div>
+</div>
+
+<!-- CHAT HISTORY -->
+<div class="chat-history">
+  <div class="label">Previous Questions</div>
+  <div id="historyContainer"></div>
+</div>
+
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
