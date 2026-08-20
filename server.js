@@ -133,7 +133,7 @@ app.post("/ask", async (req, res) => {
     }
 
     const completion = await openai.chat.completions.create({
-      model: "mistralai/mistral-7b-instruct",
+      model: "openai/gpt-oss-20b:free",
       messages: [
         { role: "system", content: SYSTEM_PROMPT },
         { role: "user", content: userQuestion }
